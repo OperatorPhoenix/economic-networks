@@ -1,0 +1,43 @@
+{
+  "dist_info_files": {
+    "economic_networks-0.1.6.dist-info/METADATA": "f5e7e475ed82e9c23e9e25b1fc8a9492585e26329ae096cc533ffa45a6678510",
+    "economic_networks-0.1.6.dist-info/RECORD": "ad78b2091a316cfe61c3300359cfcfe591981271a4780215773e6ad5f56d4857",
+    "economic_networks-0.1.6.dist-info/WHEEL": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b",
+    "economic_networks-0.1.6.dist-info/entry_points.txt": "562ff51ce892f35b5d6abc8fec08005c5e8cf0be057151f694b48fc369636107",
+    "economic_networks-0.1.6.dist-info/licenses/LICENSE": "61a195078c8d591bb2b2e8ef6e8e76cf0a19b560ca2046e2d5fa76b0d03f0989",
+    "economic_networks-0.1.6.dist-info/top_level.txt": "46a890990e551b10e68469a9195c3d186bd237448b0e6901c370b4c3e81f9642"
+  },
+  "dist_name": "economic-networks",
+  "expected_wheel_generator": "setuptools (80.9.0)",
+  "installed_file_count": 15,
+  "installed_files": {
+    "economic_networks/__init__.py": "8eb7bcc894d92e3fbd4135d1dccdde39d850eaa73a7240b11e10045f59560a01",
+    "economic_networks/__main__.py": "a9397b1d484d9277013ab9b49fd86f9b1bfc7f775ca2c7f3e12cf1acd509e2c0",
+    "economic_networks/_matching.py": "94cd019ab0097f9e666dd9f01758bc9d7f0ff78e2e03fd34f89be3ee1dbe4075",
+    "economic_networks/ballot_coalition.py": "77a3a0f64570f56999c3505098636eccae0b5269f925e2609cc04d0a5c40582f",
+    "economic_networks/certificates.py": "4708b24f492d46a9eb4f8a46a5d4803ead5deadd80822413b2149d852cbb5765",
+    "economic_networks/cli.py": "d2b0fc1f6f21a174c67abb8561aff601c14a469c5ea53d308892a64ce968dc61",
+    "economic_networks/council_sheaf.py": "7faeec39d7d7320b4ac3ebbbea4ba5778e7f60aa74b670bd074b354e4848dde6",
+    "economic_networks/distant_field_bridges.py": "f2691d149c6d0382d21d4a3f980b273c3362612c9c0fab298e85b2121511a080",
+    "economic_networks/oversight/__init__.py": "d9f39085bcb3230ac759ff36d1485224bb28bbdd597f31320789c1e2e4b96c0a",
+    "economic_networks/oversight/contrast_centers.py": "43b68ae49cd84566800a905edfb046d7f99ff6ea86c61bfc51e5fe655f481460",
+    "economic_networks/oversight/held_out_oversight.py": "1b86c49f36a506663d3d698974c5a92c70cd9271cab27056997a384958e88e09",
+    "economic_networks/oversight/matched_oversight.py": "0e08644b315f7156e1ab98f1e13cd28d88f46bfe818e197c3e58b372c224774c",
+    "economic_networks/oversight/relative_measurements.py": "c6b03089bb0656c49d4987942031e8883e191d7bc8dbfa42ecb510ea2b1a9f34",
+    "economic_networks/oversight/sequential_mechanism_audit.py": "b5d589467ea85768ac6f37383b23521409c4f08c7fa7bd0665e64b0e4a8a4158",
+    "economic_networks/shapley_exact.py": "4edd5e5786e5320d276b8842d23d1501f7f7d65687f05cc3725d231f0498c97a"
+  },
+  "py_pkg": "economic_networks",
+  "repo": "economic-networks",
+  "schema_version": "open-library-approved-payload-manifest/v2",
+  "source_anchor_sha256": {
+    "CITATION.cff": "b876493e16656b6798ba93215c6a1d52a52a022c38184b9c409fbb2092034182",
+    "LICENSE": "61a195078c8d591bb2b2e8ef6e8e76cf0a19b560ca2046e2d5fa76b0d03f0989",
+    "README.md": "b96ce854eca057cd388efda771e535971e161b61489f7e237d2bff4165254512",
+    "pyproject.toml": "639d9ebc814a95b7224c99c67bc82c12f0f8f782e234a49ea562a51fb068c61d"
+  },
+  "source_date_epoch": 1798761600,
+  "version": "0.1.6",
+  "wheel_dist_info_sha256": "b6f675b17d3cc5e6ce876b70bb8eadebdd11fd1324a3c348519db5a0ccbff84b",
+  "wheel_installed_payload_sha256": "dd38ed75325b3587718815f637e903ed41619a7e7d0098ef2d64d603f0862893"
+}

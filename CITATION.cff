@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: If you use this software, formal proof library, or research manuscript collection, please cite
+  it using the metadata below (released under MITNC-1.1).
+type: software
+title: 'Economic Networks (economic-networks): Discrete-Cent Clearing Lattices, Exact Rational Sheaf Hodge,
+  and Cooperative Voting Bounds'
+version: 0.1.6
+date-released: '2027-01-01'
+authors:
+- family-names: Phoenix
+  alias: OperatorPhoenix
+  website: https://github.com/OperatorPhoenix
+repository-code: https://github.com/OperatorPhoenix/economic-networks
+url: https://github.com/OperatorPhoenix/open-library
+license-url: https://github.com/OperatorPhoenix/economic-networks/blob/main/LICENSE
+abstract: Standalone Lean 4 and exact-rational Python library formalizing discrete-cent Eisenberg-Noe
+  clearing dichotomies (separating pre-fixed subsolutions from obligation-capped fixed points), zero-cancellation
+  Gauss-Jordan cellular-sheaf Hodge decomposition, conditional premise provenance, and exact two-bloc
+  Shapley pivotality maxima.
+keywords:
+- economic-networks
+- financial-clearing
+- eisenberg-noe
+- combinatorial-hodge-theory
+- cellular-sheaves
+- shapley-value
+- lean4
+references:
+- type: report
+  title: 'P05B: Exact Economic Networks'
+  authors:
+  - family-names: Phoenix
+    alias: OperatorPhoenix
+    website: https://github.com/OperatorPhoenix
+  year: 2027
+  url: https://github.com/OperatorPhoenix/open-library/blob/main/papers/specialized/P05B_economic_networks_and_discrete_clearing.md
